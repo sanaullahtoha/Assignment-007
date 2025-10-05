@@ -3,7 +3,7 @@ import React from "react";
 export default function TaskStatus({ tasks, onComplete }) {
   return (
     <div className="mb-6">
-      <h3 className="text-lg font-semibold mb-3">Task Status</h3>
+      <h3 className="text-lg font-semibold mb-3 text-black">Task Status</h3>
       {tasks.length === 0 ? (
         <p className="text-sm text-black">No tasks in progress.</p>
       ) : (

@@ -12,7 +12,7 @@ export default function TicketCard({ ticket, onClick }) {
       onClick={onClick}
       className="bg-white p-4 rounded-xl shadow cursor-pointer hover:shadow-lg transition"
     >
-      <div className="flex justify-between text-black">
+      <div className=" flex flex-wrap justify-between text-black">
         <h4 className="font-semibold">{ticket.title}</h4>
         <span
           className={`text-sm px-2 py-1 rounded-full ${
@@ -29,13 +29,13 @@ export default function TicketCard({ ticket, onClick }) {
       <p className="text-sm text-gray-600 mt-1 line-clamp-2">
         {ticket.description}
       </p>
-      <div className="text-xs mt-3 flex justify-between">
+      <div className="text-xs mt-3 flex justify-between flex">
         <span className={priorityColor[ticket.priority]}>
           {ticket.priority} PRIORITY
         </span>
-        <span>{ticket.createdAt}</span>
+        <span className="text-black">{ticket.createdAt}</span>
       </div>
-      <div className="text-xs text-gray-500 mt-1">{ticket.customer}</div>
+      <div className="text-xs text-gray-700 mt-1">{ticket.customer}</div>
     </div>
   );
 }

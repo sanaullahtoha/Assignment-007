@@ -4,7 +4,7 @@ import TicketCard from "./TicketCard";
 export default function TicketSection({ tickets, onCardClick }) {
   return (
     <div className="col-span-2">
-      <h3 className="text-xl font-semibold mb-4">Customer Tickets</h3>
+      <h3 className="text-xl font-semibold mb-4 text-black">Customer Tickets</h3>
       <div className="grid grid-cols-2 gap-4">
         {tickets.map(ticket => (
           <TicketCard

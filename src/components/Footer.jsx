@@ -9,9 +9,7 @@ export default function Footer() {
         <div>
           <h2 className="text-white font-bold text-lg mb-3">CS — Ticket System</h2>
           <p className="text-sm leading-relaxed">
-            Lorem Ipsum is simply dummy text of the printing and typesetting
-            industry. Lorem Ipsum has been the industry's standard dummy text
-            ever since the 1500s.
+            Here is the system by which we can buy a player as their level or position. Here you can see every details of every player and their price.
           </p>
         </div>
 

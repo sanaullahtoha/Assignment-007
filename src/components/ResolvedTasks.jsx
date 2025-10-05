@@ -3,7 +3,7 @@ import React from "react";
 export default function ResolvedTasks({ tasks }) {
   return (
     <div>
-      <h3 className="text-lg font-semibold mb-3">Resolved Task</h3>
+      <h3 className="text-lg font-semibold mb-3 text-black">Resolved Task</h3>
       {tasks.length === 0 ? (
         <p className="text-sm text-gray-500">No resolved tasks yet.</p>
       ) : (
